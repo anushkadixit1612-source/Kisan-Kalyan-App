@@ -1,9 +1,9 @@
 # My React + TypeScript Project
 
-This is a React application built using TypeScript. It is a  project built as a pat of my Trans-Discipliniary Project Centric Learning
+This is a React application built using TypeScript. It is a  project built as a pat of my Trans-Discipliniary Project Centric Learning.
 
 ## Tech Stack
-React, TypeScript, HTML, CSS, JavaScript
+React, TypeScript, HTML, CSS, JavaScript.
 
 ## How to Run
 npm install  
@@ -13,7 +13,7 @@ npm run dev
 https://kisan-kalyan-app.vercel.app/
 
 ## Author
-Anushka  
-https://github.com/aushkadixit1612
+Anushka Dixit 
+https://github.com/anushkadixit1612
 
 This project is deployed using Vercel and updates automatically on every push to GitHub.
