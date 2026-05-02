@@ -14,6 +14,6 @@ https://kisan-kalyan-app.vercel.app/
 
 ## Author
 Anushka Dixit 
-https://github.com/anushkadixit1612
+https://github.com/anushkadixit1612-source
 
 This project is deployed using Vercel and updates automatically on every push to GitHub.
