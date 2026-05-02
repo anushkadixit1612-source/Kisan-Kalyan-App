@@ -1,6 +1,6 @@
 # My React + TypeScript Project
 
-This is a React application built using TypeScript. It is a frontend project built for learning and practice.
+This is a React application built using TypeScript. It is a  project built as a pat of my Trans-Discipliniary Project Centric Learning
 
 ## Tech Stack
 React, TypeScript, HTML, CSS, JavaScript
